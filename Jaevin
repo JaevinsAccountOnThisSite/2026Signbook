@@ -14,7 +14,7 @@ h1 {
 
 p {
   font-family: baskerville;
-  font-size: 60px;
+  font-size: 48px;
   color: purple;
   text-align: center;
 }
